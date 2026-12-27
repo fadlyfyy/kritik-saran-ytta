@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="id" data-theme="siang">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#4FA8F5" id="metaThemeColor" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'self'; form-action 'self';"
+    />
+    <title>Kritik &amp; Saran YTTA — Kotak Surat Digital</title>
+    <link rel="icon" type="image/png" href="assets/logo-tahu.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <!-- Latar langit retro pixel (dekoratif) -->
+    <div class="sky-decor" aria-hidden="true">
+      <div class="pixel-cloud cloud-1"></div>
+      <div class="pixel-cloud cloud-2"></div>
+      <div class="pixel-cloud cloud-3"></div>
+    </div>
+
+    <div class="page-wrapper">
+      <main class="container">
+        <!-- Baris atas ringkas -->
+        <div class="top-strip">
+          <span class="top-badge">KOTAK SURAT DIGITAL</span>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-pressed="false"
+            aria-label="Ganti tema siang atau malam"
+          >
+            <svg
+              class="px-icon icon-moon"
+              viewBox="0 0 12 12"
+              width="14"
+              height="14"
+              aria-hidden="true"
+            >
+              <rect x="4" y="1" width="4" height="1" fill="currentColor" />
+              <rect x="3" y="2" width="3" height="1" fill="currentColor" />
+              <rect x="2" y="3" width="3" height="1" fill="currentColor" />
+              <rect x="2" y="4" width="2" height="4" fill="currentColor" />
+              <rect x="2" y="8" width="3" height="1" fill="currentColor" />
+              <rect x="3" y="9" width="6" height="1" fill="currentColor" />
+              <rect x="4" y="10" width="4" height="1" fill="currentColor" />
+              <rect x="8" y="8" width="2" height="1" fill="currentColor" />
+            </svg>
+            <svg
+              class="px-icon icon-sun"
+              viewBox="0 0 12 12"
+              width="14"
+              height="14"
+              aria-hidden="true"
+            >
+              <rect x="5" y="0" width="2" height="2" fill="currentColor" />
+              <rect x="5" y="10" width="2" height="2" fill="currentColor" />
+              <rect x="0" y="5" width="2" height="2" fill="currentColor" />
+              <rect x="10" y="5" width="2" height="2" fill="currentColor" />
+              <rect x="3" y="3" width="6" height="6" fill="currentColor" />
+              <rect x="1" y="1" width="2" height="2" fill="currentColor" />
+              <rect x="9" y="1" width="2" height="2" fill="currentColor" />
+              <rect x="1" y="9" width="2" height="2" fill="currentColor" />
+              <rect x="9" y="9" width="2" height="2" fill="currentColor" />
+            </svg>
+            <span id="themeLabel">MALAM</span>
+          </button>
+        </div>
+
+        <!-- Header Identitas YTTA -->
+        <header class="hero">
+          <div class="logo-wrap">
+            <img
+              src="assets/logo-tahu.png"
+              alt="Logo Tahu Api YTTA"
+              class="hero-logo pixel-art"
+              data-sticker="tahu"
+              width="116"
+              height="116"
+            />
+          </div>
+
+          <div class="brand-lockup" aria-label="YTTA Yang Tahu Tahu Aja">
+            <span class="brand-main">YTTA</span>
+            <span class="brand-sub">YANG TAHU TAHU AJA</span>
+          </div>
+
+          <!-- Papan nama batu terpaku -->
+          <div class="stone-plaque">
+            <span class="rivet rivet-tl" aria-hidden="true"></span>
+            <span class="rivet rivet-tr" aria-hidden="true"></span>
+            <span class="rivet rivet-bl" aria-hidden="true"></span>
+            <span class="rivet rivet-br" aria-hidden="true"></span>
+            <h1 class="plaque-title">KRITIK &amp; SARAN YTTA</h1>
+          </div>
+
+          <p class="hero-subtitle">Komentarmu berarti buat aku</p>
+        </header>
+
+        <!-- Panel 1: Form Kotak Surat -->
+        <section class="rpg-panel" aria-labelledby="formHeading">
+          <div class="panel-header">
+            <h2 id="formHeading" class="panel-title">
+              <svg
+                class="px-icon"
+                viewBox="0 0 14 10"
+                width="18"
+                height="13"
+                aria-hidden="true"
+              >
+                <rect x="0" y="0" width="14" height="10" fill="#090C20" />
+                <rect x="1" y="1" width="12" height="8" fill="#FFE8A3" />
+                <rect x="1" y="1" width="2" height="2" fill="#E39D25" />
+                <rect x="11" y="1" width="2" height="2" fill="#E39D25" />
+                <rect x="3" y="3" width="2" height="2" fill="#E39D25" />
+                <rect x="9" y="3" width="2" height="2" fill="#E39D25" />
+                <rect x="5" y="4" width="4" height="2" fill="#D94318" />
+              </svg>
+              <span>TULIS PESAN</span>
+            </h2>
+          </div>
+
+          <form id="feedbackForm" class="feedback-form" novalidate>
+            <!-- Kolom honeypot anti-bot (tersembunyi dari manusia) -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Jangan diisi</label>
+              <input
+                type="text"
+                id="website"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="senderName" class="field-label"
+                >NAMA <span class="label-opt">(OPSIONAL)</span></label
+              >
+              <input
+                type="text"
+                id="senderName"
+                name="nama"
+                class="pixel-input"
+                maxlength="40"
+                autocomplete="name"
+                placeholder="Kosongkan untuk tampil sebagai Anonim"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="senderMessage" class="field-label">PESANMU</label>
+              <textarea
+                id="senderMessage"
+                name="pesan"
+                class="pixel-input pixel-textarea"
+                maxlength="500"
+                rows="4"
+                required
+                placeholder="Tulis kritik, saran, atau ucapan buat YTTA di sini..."
+              ></textarea>
+              <div class="field-meta">
+                <span class="field-hint">Terkirim ke kotak surat YTTA</span>
+                <span class="char-counter" id="charCounter">0 / 500</span>
+              </div>
+            </div>
+
+            <fieldset class="field-group sticker-fieldset">
+              <legend class="field-label">PILIH STIKER KARAKTER</legend>
+              <div class="sticker-grid">
+                <label class="sticker-option">
+                  <input
+                    type="radio"
+                    name="stiker"
+                    value="tahu"
+                    class="sr-only"
+                    checked
+                  />
+                  <span class="sticker-card">
+                    <img
+                      src="assets/logo-tahu.png"
+                      alt="Kopedes"
+                      class="sticker-thumb pixel-art"
+                      data-sticker="tahu"
+                      width="48"
+                      height="48"
+                    />
+                    <span class="sticker-name">KOPEDES</span>
+                  </span>
+                </label>
+
+                <label class="sticker-option">
+                  <input
+                    type="radio"
+                    name="stiker"
+                    value="jamur"
+                    class="sr-only"
+                  />
+                  <span class="sticker-card">
+                    <img
+                      src="assets/maskot-jamur.png"
+                      alt="Jamur"
+                      class="sticker-thumb pixel-art"
+                      data-sticker="jamur"
+                      width="48"
+                      height="48"
+                    />
+                    <span class="sticker-name">JAMUR</span>
+                  </span>
+                </label>
+
+                <label class="sticker-option">
+                  <input
+                    type="radio"
+                    name="stiker"
+                    value="ikan"
+                    class="sr-only"
+                  />
+                  <span class="sticker-card">
+                    <img
+                      src="assets/maskot-ikan.png"
+                      alt="Tongkol"
+                      class="sticker-thumb pixel-art"
+                      data-sticker="ikan"
+                      width="48"
+                      height="48"
+                    />
+                    <span class="sticker-name">TONGKOL</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <button type="submit" id="submitBtn" class="pixel-btn btn-primary">
+              <span id="submitBtnText">KIRIM PESAN</span>
+            </button>
+
+            <div
+              id="formFeedback"
+              class="status-banner"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></div>
+          </form>
+        </section>
+
+        <!-- Panel 2: Papan Ucapan (Pesan yang disetujui admin) -->
+        <section class="rpg-panel" aria-labelledby="wallHeading">
+          <div class="panel-header panel-header-split">
+            <h2 id="wallHeading" class="panel-title">
+              <svg
+                class="px-icon"
+                viewBox="0 0 14 12"
+                width="18"
+                height="15"
+                aria-hidden="true"
+              >
+                <rect x="1" y="1" width="12" height="8" fill="#6EE4FF" />
+                <rect x="0" y="2" width="14" height="6" fill="#6EE4FF" />
+                <rect x="2" y="2" width="10" height="6" fill="#0E1333" />
+                <rect x="3" y="4" width="8" height="1" fill="#F6FAFF" />
+                <rect x="3" y="6" width="5" height="1" fill="#9EC6E8" />
+                <rect x="3" y="9" width="2" height="2" fill="#6EE4FF" />
+                <rect x="2" y="11" width="1" height="1" fill="#6EE4FF" />
+              </svg>
+              <span>PAPAN UCAPAN</span>
+            </h2>
+            <div class="wall-controls">
+              <span class="count-pill" id="messageCount">0 PESAN</span>
+              <button
+                type="button"
+                class="refresh-btn"
+                id="refreshBtn"
+                aria-label="Muat ulang pesan"
+              >
+                <svg
+                  class="px-icon"
+                  viewBox="0 0 12 12"
+                  width="13"
+                  height="13"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="1" width="6" height="2" fill="currentColor" />
+                  <rect x="2" y="3" width="2" height="2" fill="currentColor" />
+                  <rect x="9" y="2" width="2" height="3" fill="currentColor" />
+                  <rect x="7" y="4" width="4" height="1" fill="currentColor" />
+                  <rect x="8" y="7" width="2" height="2" fill="currentColor" />
+                  <rect x="3" y="9" width="6" height="2" fill="currentColor" />
+                  <rect x="1" y="7" width="2" height="3" fill="currentColor" />
+                  <rect x="1" y="7" width="4" height="1" fill="currentColor" />
+                </svg>
+                <span>SEGARKAN</span>
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="wallState"
+            class="wall-state"
+            role="status"
+            aria-live="polite"
+          >
+            Memuat pesan...
+          </div>
+
+          <ul id="messageList" class="message-list" hidden></ul>
+        </section>
+      </main>
+
+      <!-- Semak, rumput, dan tanah bata pixel di bagian bawah -->
+      <footer class="ground-stage">
+        <div class="bushes-row" aria-hidden="true">
+          <span class="bush bush-lg"></span>
+          <span class="bush bush-sm"></span>
+          <span class="bush bush-md"></span>
+        </div>
+        <div class="grass-cap" aria-hidden="true"></div>
+        <div class="dirt-footer">
+          <p class="footer-text">YTTA &bull; Yang Tahu Tahu Aja</p>
+          <p class="footer-sub">Kotak Surat Digital Pelanggan</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="assets/app.js" defer></script>
+  </body>
+</html>
